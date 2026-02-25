@@ -1,0 +1,112 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    height: 100vh
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.65); 
+    z-index: 0;
+}
+
+
+.todo-card {
+    position: relative;
+    z-index: 1;
+}
+
+
+.todo-card:hover {
+    transform: translateY(-3px);
+}
+
+
+h3 {
+    letter-spacing: 0.5px;
+}
+
+
+.form-control {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 2px rgba(56,189,248,0.3);
+    background: rgba(255,255,255,0.12);
+    color: white;
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+
+#add {
+    border-radius: 10px;
+    background: linear-gradient(135deg, #38bdf8, #6366f1);
+    border: none;
+    color: white;
+    transition: 0.25s;
+}
+
+#add:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(56,189,248,0.4);
+}
+
+
+.list-group-item {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.05);
+    color: #e2e8f0;
+    margin-bottom: 10px;
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    transition: all 0.25s ease;
+}
+
+.list-group-item:hover {
+    transform: translateX(4px);
+    background: rgba(255,255,255,0.08);
+}
+
+
+.btn-remove {
+    border-radius: 8px;
+    background: linear-gradient(135deg, #fb7185, #f43f5e);
+    border: none;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn-remove:hover {
+    transform: scale(1.08);
+    box-shadow: 0 4px 12px rgba(244,63,94,0.5);
+}
+
+
+.list-group-item {
+    animation: fadeSlide 0.3s ease;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
